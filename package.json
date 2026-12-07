@@ -1,0 +1,16 @@
+{
+  "name": "smdiff-cli",
+  "version": "0.1.0",
+  "description": "Diff two sitemap.xml files and report added, removed, and updated URLs.",
+  "author": "Liam Bennett",
+  "license": "MIT",
+  "type": "module",
+  "bin": {
+    "smdiff": "./src/cli.ts"
+  },
+  "scripts": {
+    "start": "node --experimental-strip-types src/cli.ts",
+    "test": "node --experimental-strip-types --test tests/",
+    "check": "node --experimental-strip-types --check src/cli.ts"
+  }
+}
